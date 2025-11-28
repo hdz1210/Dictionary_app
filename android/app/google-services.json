@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855787820728",
+    "project_id": "myapp1-eb2a0",
+    "storage_bucket": "myapp1-eb2a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855787820728:android:f7eda1422f3430986b064d",
+        "android_client_info": {
+          "package_name": "com.hieu.dictionary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlpKyCRnLPmLfByLm6vh8Ksc16CMGkFkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
